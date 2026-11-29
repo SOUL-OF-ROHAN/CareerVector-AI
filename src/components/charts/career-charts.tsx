@@ -61,6 +61,7 @@ export function CareerDnaRadarChart({
             stroke="#22D3EE"
             fill="#7565F6"
             fillOpacity={0.45}
+            isAnimationActive={false}
           />
           <Tooltip
             contentStyle={{
@@ -122,6 +123,9 @@ export function ReadinessHistoryChart({ snapshots }: { snapshots: ReadinessSnaps
             stroke="#22D3EE"
             strokeWidth={2.5}
             fill="url(#readinessFill)"
+            dot={{ r: 4, fill: '#22D3EE', stroke: '#080D19', strokeWidth: 2 }}
+            activeDot={{ r: 6 }}
+            isAnimationActive={false}
           />
         </AreaChart>
       </ResponsiveContainer>
@@ -154,7 +158,7 @@ export function ReadinessBreakdownChart({ snapshot }: { snapshot: ReadinessSnaps
               fontSize: '12px',
             }}
           />
-          <Bar dataKey="score" name="Component Score" radius={[6, 6, 0, 0]}>
+          <Bar dataKey="score" name="Component Score" radius={[6, 6, 0, 0]} isAnimationActive={false}>
             {rows.map((entry) => (
               <Cell key={entry.metric} fill={entry.color} />
             ))}

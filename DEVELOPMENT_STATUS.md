@@ -29,8 +29,10 @@
 - [x] **PHASE 8 — Quality Assurance & Testing**
   - Passed TypeScript strict check, ESLint, Vitest unit + multi-user isolation suite, Next.js production build, and full 17-scenario Playwright E2E journey in Chrome.
 - [x] **PHASE 9 — Submission Preparation (Local)**
-  - Authored `README.md`, `docs/ARCHITECTURE.md`, `docs/DEMO_AND_VIDEO_CHECKLIST.md`, `.env.example`, and captured verified UI screenshots in `docs/screenshots/`.
-  - Initialized clean Git repository ready to push to a public GitHub remote.
+  - Authored comprehensive `README.md`, `docs/ARCHITECTURE.md`, `docs/DEMO_AND_VIDEO_CHECKLIST.md`, `docs/SUBMISSION_CHECKLIST.md`, and `.env.example`.
+  - Captured 13 toast-free production screenshots across all key flows in `docs/screenshots/`.
+  - Fixed Recharts initial-animation/single-point dot visibility (`src/components/charts/career-charts.tsx`) and live project readiness snapshot syncing (`src/app/api/projects/route.ts`).
+  - Verified zero leaked API keys/credentials and clean `.gitignore` exclusions; prepared local Git repository without pushing externally.
 
 ## Test Results (Verified After Final Edit)
 

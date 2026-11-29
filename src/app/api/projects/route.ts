@@ -99,7 +99,7 @@ export async function POST(request: Request) {
 
     const workspace = await repository.syncIntelligencePipeline(user.id, {
       regenerateRoadmap: false,
-      captureSnapshot: body.status === 'completed' || Boolean(body.githubUrl?.trim()),
+      captureSnapshot: true,
       snapshotNotes: `Project progress updated: ${catalogProject.title} (${studentProject.status}).`,
     });
 

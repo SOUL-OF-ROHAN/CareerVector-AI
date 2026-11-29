@@ -16,7 +16,7 @@ test.describe('CareerVector AI — Complete 17-Scenario Student Journey & Isolat
     // 1. Landing page & invalid login check
     await page.goto('/');
     await expect(page.getByRole('heading', { name: /Turn career confusion/i })).toBeVisible();
-    await page.screenshot({ path: 'docs/screenshots/01-landing.png', fullPage: false });
+    await page.screenshot({ path: 'test-results/01-landing.png', fullPage: false });
 
     await page.goto('/auth');
     await page.fill('#email', 'nonexistent@test.edu');
@@ -49,7 +49,7 @@ test.describe('CareerVector AI — Complete 17-Scenario Student Journey & Isolat
     await page.waitForURL('**/career-dna');
 
     await expect(page.getByText(/Self-Reported vs Objectively Assessed Skills/i)).toBeVisible();
-    await page.screenshot({ path: 'docs/screenshots/02-career-dna.png', fullPage: false });
+    await page.screenshot({ path: 'test-results/02-career-dna.png', fullPage: false });
 
     // 4. Discover Career Matches (/careers)
     await page.goto('/careers');
@@ -102,7 +102,7 @@ test.describe('CareerVector AI — Complete 17-Scenario Student Journey & Isolat
     await page.getByRole('button', { name: /Postpone/i }).first().click();
     await page.getByRole('button', { name: /Recalculate Roadmap/i }).click();
     await expect(page.getByText(/Recalculated plan/i)).toBeVisible({ timeout: 10000 });
-    await page.screenshot({ path: 'docs/screenshots/03-roadmap.png', fullPage: false });
+    await page.screenshot({ path: 'test-results/03-roadmap.png', fullPage: false });
 
     await page.goto('/tasks');
     await expect(page.getByRole('heading', { name: /Daily Learning Tasks/i })).toBeVisible();
@@ -138,7 +138,7 @@ test.describe('CareerVector AI — Complete 17-Scenario Student Journey & Isolat
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/dashboard');
     await expect(page.getByText(/Welcome back, Aarav Test/i)).toBeVisible();
-    await page.screenshot({ path: 'docs/screenshots/04-dashboard.png', fullPage: false });
+    await page.screenshot({ path: 'test-results/04-dashboard.png', fullPage: false });
     await page.setViewportSize({ width: 390, height: 844 });
     await expect(page.getByText(/Welcome back, Aarav Test/i)).toBeVisible();
     await page.setViewportSize({ width: 1280, height: 800 });

@@ -1,9 +1,1 @@
-# Next Session: CareerVector-AI
-
-## Immediate Goals
-- [ ] Define initial requirements and technical specification.
-- [ ] Implement core functionality.
-
-## Notes & Starting Point
-- Fresh project initialized. Begin by detailing project requirements with Antigravity.
-- Ready for active development.
+# Next Session: CareerVector-AI\n\nUser manual actions:\n1. Record live demo video & upload to Google Drive.\n2. Update README.md links & push public repo to GitHub.\n3. Submit repo URL on Unstop.

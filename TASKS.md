@@ -1,12 +1,1 @@
-# Tasks: CareerVector-AI
-
-## Pending Tasks
-- [ ] Set up development dependencies and project skeleton
-- [ ] Implement MVP features
-- [ ] Add verification tests
-
-## In Progress
-- [-] Initial requirements definition
-
-## Completed
-- [x] Create project workspace and context files (2026-11-29)
+# Tasks: CareerVector-AI\n\n- [x] Verify full build, typecheck, lint, Vitest, and Playwright E2E\n- [x] Capture 13 clean screenshots across all flows\n- [x] Update README.md & create docs/SUBMISSION_CHECKLIST.md\n- [x] Clean temp folders & verify zero secrets\n- [ ] Manual GitHub push, Google Drive video upload, and Unstop submission

@@ -108,7 +108,7 @@ Built using TypeScript, Next.js, Supabase, Playwright, and Vitest, with AI codin
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPO_URL>
+git clone https://github.com/rohanyadav0309-ctrl/CareerVector-AI.git
 cd CareerVector-AI
 npm install
 ```
@@ -196,7 +196,7 @@ npm run test:e2e     # Full 17-scenario Playwright Chrome E2E journey
 
 ## 10. Submission Links
 
-- **Public GitHub Repository**: `[PLACEHOLDER: Paste public GitHub repository URL after pushing]`
+- **Public GitHub Repository**: https://github.com/rohanyadav0309-ctrl/CareerVector-AI
 - **Live Demo URL (Optional Hosted Vercel Deployment)**: `[PLACEHOLDER: Paste Vercel production URL if deployed]`
 - **Mandatory Working Demo Video (Google Drive)**: `[PLACEHOLDER: Record working app video via docs/DEMO_AND_VIDEO_CHECKLIST.md, upload to Google Drive with "Anyone with the link can view", and paste link here]`
 

@@ -1,6 +1,6 @@
 # CareerVector AI — AI-Powered Career Development Platform
 
-> **UnsaidTalks.com Hackathon Submission (29 November 2026)** · Transform career confusion into an explainable, adaptive, evidence-backed technology career journey.
+> UnsaidTalks.com Hackathon Submission (29 November 2026)
 
 ---
 
@@ -204,4 +204,9 @@ npm run test:e2e     # Full 17-scenario Playwright Chrome E2E journey
 
 ## 11. Submission Readiness Checklist
 
-See [docs/SUBMISSION_CHECKLIST.md](./docs/SUBMISSION_CHECKLIST.md) and [docs/DEMO_AND_VIDEO_CHECKLIST.md](./docs/DEMO_AND_VIDEO_CHECKLIST.md).
+
+## 🎥 CareerVector AI – Project Demo Video
+
+Watch the complete working demonstration of CareerVector AI:
+
+[▶ Watch Demo Video on Google Drive]  (https://drive.google.com/file/d/1-8QBmBMiLyd0oh3ytI5kuUMjkcI-Hn79/view?usp=drive_link)

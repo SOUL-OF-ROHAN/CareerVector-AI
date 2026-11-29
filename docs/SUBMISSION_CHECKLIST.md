@@ -22,8 +22,9 @@ Follow these exact manual steps before submitting on Unstop:
 ## 3. Update README Links & Push to Public GitHub Repo
 - [ ] Paste the Google Drive video link into `README.md` under Section 10
 - [ ] (Optional) Deploy to Vercel and paste the Live Demo URL into `README.md`
-- [ ] Create a **Public** GitHub repository (private repositories lead to disqualification)
-- [ ] Commit your `README.md` link edit and push to `origin main`
+- [x] Create a **Public** GitHub repository (`https://github.com/rohanyadav0309-ctrl/CareerVector-AI`)
+- [x] Push initial project and docs to `origin main`
+- [ ] Commit your `README.md` Google Drive video link (and optional Vercel URL) edit and push to `origin main`
 - [ ] Verify in an incognito browser that the GitHub repo is public and README screenshots + video link render cleanly
 
 ## 4. Submit on Unstop

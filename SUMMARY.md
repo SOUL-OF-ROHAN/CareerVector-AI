@@ -1,1 +1,1 @@
-# Project Summary: CareerVector-AI\n\nPrepared CareerVector-AI for UnsaidTalks Hackathon submission (verified build, tests, 13 clean screenshots, submission checklist, and secret scan).
+Created public GitHub repository https://github.com/rohanyadav0309-ctrl/CareerVector-AI, updated README/status docs, verified zero leaked secrets, and pushed main branch.

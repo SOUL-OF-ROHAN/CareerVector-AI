@@ -50,4 +50,5 @@
 
 ## Deployment Status
 - Local production build (`npm run build`) verified and running cleanly.
-- Not yet pushed to GitHub or deployed to Vercel (Vercel team authorization and live Supabase/Gemini credentials are pending user provisioning).
+- Pushed `main` branch to **public** GitHub repository: `https://github.com/rohanyadav0309-ctrl/CareerVector-AI`.
+- Vercel deployment is optional/not yet deployed (Vercel team authorization and live Supabase/Gemini credentials are pending user provisioning).

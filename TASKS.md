@@ -1,1 +1,1 @@
-# Tasks: CareerVector-AI\n\n- [x] Verify full build, typecheck, lint, Vitest, and Playwright E2E\n- [x] Capture 13 clean screenshots across all flows\n- [x] Update README.md & create docs/SUBMISSION_CHECKLIST.md\n- [x] Clean temp folders & verify zero secrets\n- [ ] Manual GitHub push, Google Drive video upload, and Unstop submission
+Upload demo video to Google Drive|Update README Section 10 with Google Drive link and push|Submit public GitHub repository on Unstop

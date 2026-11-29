@@ -1,1 +1,1 @@
-# Next Session: CareerVector-AI\n\nUser manual actions:\n1. Record live demo video & upload to Google Drive.\n2. Update README.md links & push public repo to GitHub.\n3. Submit repo URL on Unstop.
+1. Upload screen recording MP4/WebM to Google Drive with Anyone with the link can view access. 2. Paste the Google Drive link into README.md Section 10 and push to origin main. 3. Submit https://github.com/rohanyadav0309-ctrl/CareerVector-AI on Unstop.

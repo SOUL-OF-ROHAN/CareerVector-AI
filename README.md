@@ -206,3 +206,12 @@ npm run test:e2e     # Full 17-scenario Playwright Chrome E2E journey
 ## 11. Submission Readiness Checklist
 
 See [docs/SUBMISSION_CHECKLIST.md](./docs/SUBMISSION_CHECKLIST.md).
+
+---
+
+## 🎥 CareerVector AI – Project Demo Video
+
+Watch the complete working demonstration of CareerVector AI:
+
+- [▶ Watch Demo Video on Google Drive](https://drive.google.com/file/d/1-8QBmBMiLyd0oh3ytI5kuUMjkcI-Hn79/view?usp=drive_link)
+- [▶ Watch Demo Video on YouTube](https://youtu.be/KXq4HXZNHRY)

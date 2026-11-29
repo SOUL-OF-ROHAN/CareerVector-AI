@@ -1,1 +1,1 @@
-Upload demo video to Google Drive|Update README Section 10 with Google Drive link and push|Submit public GitHub repository on Unstop
+Verify public GitHub repo in incognito browser|Submit repository on Unstop

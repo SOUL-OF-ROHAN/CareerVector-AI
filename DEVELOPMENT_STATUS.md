@@ -29,7 +29,7 @@
 - [x] **PHASE 8 — Quality Assurance & Testing**
   - Passed TypeScript strict check, ESLint, Vitest unit + multi-user isolation suite, Next.js production build, and full 17-scenario Playwright E2E journey in Chrome.
 - [x] **PHASE 9 — Submission Preparation (Local)**
-  - Authored comprehensive `README.md`, `docs/ARCHITECTURE.md`, `docs/DEMO_AND_VIDEO_CHECKLIST.md`, `docs/SUBMISSION_CHECKLIST.md`, and `.env.example`.
+  - Authored comprehensive `README.md`, `docs/ARCHITECTURE.md`, `docs/SUBMISSION_CHECKLIST.md`, and `.env.example`.
   - Captured 13 toast-free production screenshots across all key flows in `docs/screenshots/`.
   - Fixed Recharts initial-animation/single-point dot visibility (`src/components/charts/career-charts.tsx`) and live project readiness snapshot syncing (`src/app/api/projects/route.ts`).
   - Verified zero leaked API keys/credentials and clean `.gitignore` exclusions; prepared local Git repository without pushing externally.
@@ -46,7 +46,7 @@
 
 ## Known Issues & Missing Credentials
 - Live credentials (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `GEMINI_API_KEY`) are not currently set in local environment variables. The app operates end-to-end via local SQLite persistence and clearly labeled Deterministic AI Demo Mode until `.env.local` or Vercel environment variables are populated.
-- Screen-recording video has not been recorded/uploaded yet (`README.md` retains an explicit pending placeholder and `docs/DEMO_AND_VIDEO_CHECKLIST.md` provides the storyboard).
+- Working demo video links (Google Drive & YouTube) are published in `README.md` Section 10.
 
 ## Deployment Status
 - Local production build (`npm run build`) verified and running cleanly.

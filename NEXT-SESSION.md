@@ -1,1 +1,1 @@
-1. Upload screen recording MP4/WebM to Google Drive with Anyone with the link can view access. 2. Paste the Google Drive link into README.md Section 10 and push to origin main. 3. Submit https://github.com/rohanyadav0309-ctrl/CareerVector-AI on Unstop.
+1. Verify the public GitHub repo in an incognito browser (screenshots, Google Drive link, and YouTube link). 2. Submit https://github.com/rohanyadav0309-ctrl/CareerVector-AI on Unstop.

@@ -13,18 +13,18 @@ Follow these exact manual steps before submitting on Unstop:
 - [x] `docs/screenshots/` contains verified screenshots of Landing, Auth, Dashboard, Career DNA, Career Explorer, Assessment, Skill Gaps, Roadmap, Projects, Portfolio, AI Mentor, Weekly Review, and Career Readiness
 
 ## 2. Record & Upload Mandatory Demo Video
-- [ ] Start local app (`npm run build && npm run start`) or open live Vercel URL
-- [ ] Record a 3–5 minute 1080p screen recording walking through `docs/DEMO_AND_VIDEO_CHECKLIST.md`
-- [ ] Upload MP4/WebM video to Google Drive
-- [ ] Set Google Drive sharing access to **"Anyone with the link → Viewer"**
-- [ ] Copy the Google Drive link
+- [x] Start local app (`npm run build && npm run start`) or open live Vercel URL
+- [x] Record a complete working walkthrough video of the platform
+- [x] Upload video to Google Drive (`https://drive.google.com/file/d/1-8QBmBMiLyd0oh3ytI5kuUMjkcI-Hn79/view?usp=drive_link`) and YouTube (`https://youtu.be/KXq4HXZNHRY`)
+- [x] Set Google Drive sharing access to **"Anyone with the link → Viewer"**
+- [x] Copy and link video URLs
 
 ## 3. Update README Links & Push to Public GitHub Repo
-- [ ] Paste the Google Drive video link into `README.md` under Section 10
+- [x] Paste the Google Drive and YouTube demo video links into `README.md` under Section 10
 - [ ] (Optional) Deploy to Vercel and paste the Live Demo URL into `README.md`
 - [x] Create a **Public** GitHub repository (`https://github.com/rohanyadav0309-ctrl/CareerVector-AI`)
 - [x] Push initial project and docs to `origin main`
-- [ ] Commit your `README.md` Google Drive video link (and optional Vercel URL) edit and push to `origin main`
+- [x] Commit `README.md` Google Drive & YouTube video links and push to `origin main`
 - [ ] Verify in an incognito browser that the GitHub repo is public and README screenshots + video link render cleanly
 
 ## 4. Submit on Unstop

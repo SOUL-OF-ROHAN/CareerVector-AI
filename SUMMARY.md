@@ -1,1 +1,1 @@
-Created public GitHub repository https://github.com/rohanyadav0309-ctrl/CareerVector-AI, updated README/status docs, verified zero leaked secrets, and pushed main branch.
+Added Google Drive and YouTube demo video links to README.md Section 10, removed docs/DEMO_AND_VIDEO_CHECKLIST.md and cleaned its references, verified secrets, and pushed to public GitHub repository https://github.com/rohanyadav0309-ctrl/CareerVector-AI.

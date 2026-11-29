@@ -197,11 +197,12 @@ npm run test:e2e     # Full 17-scenario Playwright Chrome E2E journey
 ## 10. Submission Links
 
 - **Public GitHub Repository**: https://github.com/rohanyadav0309-ctrl/CareerVector-AI
+- **Working Demo Video (Google Drive)**: https://drive.google.com/file/d/1-8QBmBMiLyd0oh3ytI5kuUMjkcI-Hn79/view?usp=drive_link
+- **Working Demo Video (YouTube)**: https://youtu.be/KXq4HXZNHRY
 - **Live Demo URL (Optional Hosted Vercel Deployment)**: `[PLACEHOLDER: Paste Vercel production URL if deployed]`
-- **Mandatory Working Demo Video (Google Drive)**: `[PLACEHOLDER: Record working app video via docs/DEMO_AND_VIDEO_CHECKLIST.md, upload to Google Drive with "Anyone with the link can view", and paste link here]`
 
 ---
 
 ## 11. Submission Readiness Checklist
 
-See [docs/SUBMISSION_CHECKLIST.md](./docs/SUBMISSION_CHECKLIST.md) and [docs/DEMO_AND_VIDEO_CHECKLIST.md](./docs/DEMO_AND_VIDEO_CHECKLIST.md).
+See [docs/SUBMISSION_CHECKLIST.md](./docs/SUBMISSION_CHECKLIST.md).

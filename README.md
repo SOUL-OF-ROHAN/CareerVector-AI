@@ -1,5 +1,11 @@
 # CareerVector AI — AI-Powered Career Development Platform
 
+## 🌐 Live Demo
+
+[![Live on Netlify](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://rohan-careervector-ai.netlify.app)
+
+**Live URL:** [https://rohan-careervector-ai.netlify.app](https://rohan-careervector-ai.netlify.app)
+
 > **UnsaidTalks.com Hackathon Submission (29 November 2026)** · Transform career confusion into an explainable, adaptive, evidence-backed technology career journey.
 
 ---

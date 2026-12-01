@@ -21,6 +21,9 @@ let dbInstance: NodeDatabaseSync | null = null;
 function getDbPath(): string {
   const custom = process.env.CAREERVECTOR_SQLITE_PATH?.trim();
   if (custom) return custom;
+  if (process.env.NETLIFY || process.env.AWS_LAMBDA_FUNCTION_NAME) {
+    return '/tmp/careervector.db';
+  }
   return path.join(process.cwd(), '.data', 'careervector.db');
 }
 
